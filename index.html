@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Iqra Malik</title>
+<meta name="description" content="Iqra Malik: technology risk, GRC engineering and cybersecurity community.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+:root{--bg:#f7f2e7;--ink:#24133d;--soft:#5d4e73;--accent:#4b2285;--line:#d9cfe0;--card:#fffdf7;--on:#f7f2e7}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#190d2b;--ink:#f4eddf;--soft:#c3b5d6;--accent:#c7a8ff;--line:#3d2b59;--card:#23143a;--on:#190d2b}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#190d2b;--ink:#f4eddf;--soft:#c3b5d6;--accent:#c7a8ff;--line:#3d2b59;--card:#23143a;--on:#190d2b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 "Bricolage Grotesque",system-ui,sans-serif}
+button,input{font-family:inherit}
+.wrap{max-width:1020px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.15;text-wrap:balance;margin:0}
+h1{font-size:clamp(34px,6.5vw,58px);max-width:18ch}
+h2{font-size:30px;margin-bottom:14px}
+h3{font-size:20px}
+a{color:var(--accent)}a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+p{max-width:64ch;margin:10px 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header.wrap{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;padding-top:22px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.name{font:700 22px "Bricolage Grotesque",sans-serif;color:var(--ink);text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:4px 18px}
+nav a{text-decoration:none;color:var(--soft);font-size:16px;padding:4px 0;border-bottom:2px solid transparent}
+nav a[aria-current]{color:var(--ink);border-color:var(--accent)}
+section.page{padding:72px 0 8px}
+.lede{font-size:17px;line-height:1.85;color:var(--soft)}
+#p-home h1{margin-bottom:6px}
+.say{margin:0 0 32px;font-size:15px;color:var(--soft)}
+.hero .lede{margin:0 0 26px}
+#p-home{padding-top:56px}
+#p-home .carousel{margin-top:56px}
+.btn{display:inline-block;background:var(--accent);color:var(--on);padding:10px 18px;border-radius:6px;text-decoration:none;font-weight:600;margin:14px 14px 0 0}
+.list{list-style:none;margin:16px 0 0;padding:0}
+.list li{display:grid;grid-template-columns:150px 1fr;gap:4px 20px;padding:20px 0;border-top:1px solid var(--line)}
+.list .meta{color:var(--soft);font-size:15px;padding-top:2px}
+.list p{margin:6px 0 0}
+.carousel{margin:40px 0}
+.track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}
+.track:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.track img{display:block;flex:none;height:360px;width:auto;border-radius:16px;scroll-snap-align:start}
+.arrows{display:flex;justify-content:flex-end;gap:8px;margin-top:8px}
+.arrows button{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--accent);font-size:18px;cursor:pointer}
+.arrows button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+@media (prefers-reduced-motion:no-preference){.track{scroll-behavior:smooth}}
+@media (max-width:560px){.track img{height:190px}}
+#p-about{max-width:720px}
+#p-about h1{margin-bottom:20px}
+#p-about h2{font-size:24px;margin:44px 0 12px}
+#p-about li{margin:6px 0}
+#p-about p+p{margin-top:26px}
+#p-about ul{padding-left:22px}
+#p-about .certs{list-style:none;margin:0;padding:0}
+#p-about .certs li{display:flex;align-items:center;gap:18px;margin:0;padding:9px 0;border-bottom:1px solid var(--line)}
+.certs .tile{flex:none;width:52px;height:52px;display:grid;place-content:center;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--accent);font-size:11px;font-weight:700}
+.certs .cert{font-weight:600}
+.certs .issuer{margin-left:auto;text-align:right;color:var(--soft);font-size:16px}
+#p-about h3{margin:40px 0 16px}
+#p-about .role{margin:0 0 8px;font-weight:600}
+#p-about .when{margin:0 0 22px;font-size:15px;color:var(--soft)}
+#p-about .carousel{margin:18px 0 40px}
+#p-about .track img{height:280px}
+#p-projects h2{margin-bottom:34px}
+#p-projects h4{font-size:18px;margin:36px 0 10px}
+#p-projects .btn{font-size:15px;padding:6px 13px}
+#p-projects .tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:12px 0 0;padding:0}
+#p-projects .tags li{border:1px solid var(--line);border-radius:999px;padding:2px 12px;font-size:14px;color:var(--soft)}
+.controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.controls div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.controls b{display:block;color:var(--accent);font-size:14px}
+.controls strong{display:block;line-height:1.35;margin:2px 0}
+.controls p{margin:8px 0 0;font-size:16px}
+@media (max-width:640px){.controls{grid-template-columns:minmax(0,1fr)}}
+.shot{flex:none;height:280px;aspect-ratio:4/3;display:grid;place-content:center;text-align:center;border:1.5px dashed var(--line);border-radius:16px;color:var(--soft);font-size:15px;scroll-snap-align:start}
+@media (max-width:560px){#p-about .track img,.shot{height:190px}}
+.creator{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:56px;align-items:center}
+#p-home .creator .carousel{margin:0;min-width:0}
+.clip{flex:none;width:200px;aspect-ratio:9/16;display:grid;place-content:center;text-align:center;border:1.5px dashed var(--line);border-radius:16px;color:var(--soft);font-size:15px;scroll-snap-align:start}
+@media (max-width:760px){.creator{grid-template-columns:minmax(0,1fr);gap:28px}}
+.hero{display:grid;grid-template-columns:1fr 300px;gap:80px;align-items:center}
+.hero img{width:100%;height:auto;border-radius:24px;display:block}
+@media (max-width:760px){section.page{padding-top:44px}.hero{grid-template-columns:1fr;gap:36px}.hero img{max-width:280px}}
+.stats{display:flex;flex-wrap:wrap;gap:14px 40px;margin:18px 0}
+.stats b{display:block;font:700 34px "Bricolage Grotesque",sans-serif;color:var(--accent);font-variant-numeric:tabular-nums}
+.post{max-width:720px}
+.post h2{font-size:24px;margin:36px 0 10px}
+.post li{margin:8px 0}
+.byline{font-size:15px;color:var(--soft);margin:12px 0 28px}
+footer.wrap{margin-top:56px;padding:20px 0 36px;border-top:1px solid var(--line);color:var(--soft);font-size:15px}
+@media (max-width:560px){.list li{grid-template-columns:1fr}}
+</style>
+<header class="wrap">
+  <a class="name" href="#home">Iqra Malik</a>
+  <nav aria-label="Main">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a>
+  </nav>
+</header>
+<main class="wrap">
+
+<section class="page" id="p-home">
+  <div class="hero"><div>
+  <h1>Hi! I'm Iqra :)</h1>
+  <p class="say">(pronounced "ick-ruh")</p>
+  <p class="lede">By day, I'm a Senior Associate in Technology Risk and Control at American Express. Outside of work, I give back to the security community through leadership roles in professional organizations such as ISACA and the GRC Engineering Club.</p>
+  <p class="lede">Nowadays, I've been exploring GRC engineering concepts and thinking about how automation can make compliance less manual and more meaningful. I'm curious about where it can take the field, and I enjoy learning alongside others who are figuring it out too!</p>
+  <div style="display:flex;gap:32px;margin-top:40px;font-size:16px"><a href="https://www.linkedin.com/in/iqramalik/" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin" aria-hidden="true" style="margin-right:6px"></i>LinkedIn</a><a href="https://github.com/iqma1" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github" aria-hidden="true" style="margin-right:6px"></i>GitHub</a></div>
+  </div><img src="iqra.png" width="451" height="451" alt="Iqra smiling in a purple graduation gown"></div>
+  <div class="carousel">
+    <div class="track" tabindex="0" role="region" aria-label="Photos">
+      <img src="club-talk.jpg" width="1200" height="676" loading="lazy" alt="Speaking into a microphone to a seated audience at a chapter event">
+      <img src="cybertech.jpg" width="800" height="1170" loading="lazy" alt="Speaking on stage at Cybertech NYC 2024">
+      <img src="isaca-gala.jpg" width="827" height="1200" loading="lazy" alt="In a black dress at an ISACA awards dinner">
+      <img src="isaca-stage.jpg" width="903" height="1200" loading="lazy" alt="On stage during the ISACA case study competition awards">
+      <img src="group.jpg" width="1200" height="896" loading="lazy" alt="A group photo of six women in front of a black backdrop">
+      <img src="panel.jpg" width="980" height="695" loading="lazy" alt="Seated at the front of a seminar hall during a panel">
+    </div>
+    <div class="arrows"><button type="button" data-dir="-1" aria-label="Previous photos">&#8592;</button><button type="button" data-dir="1" aria-label="Next photos">&#8594;</button></div>
+  </div>
+  <div class="creator"><div>
+  <h2>I also create cybersecurity content!</h2>
+  <p>I turn (what seems like) complex cybersecurity topics into short-form content that anyone can follow, from AI security and AI-driven attacks to DevSecOps, threat modeling and the cloud. I also add a sprinkle of career advice and scholarship opportunities for those trying to break into the industry.</p>
+  <div class="stats"><div><b>17.8K+</b>followers across TikTok, Instagram and LinkedIn</div><div><b>1,200+</b>newsletter subscribers</div></div>
+  <div style="display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:24px;font-size:16px"><a href="https://www.tiktok.com/@iqraxma"><i class="fa-brands fa-tiktok" aria-hidden="true" style="margin-right:6px"></i>TikTok</a><a href="https://www.instagram.com/iqraxma"><i class="fa-brands fa-instagram" aria-hidden="true" style="margin-right:6px"></i>Instagram</a></div>
+  </div>
+  <div class="carousel">
+    <div class="track" tabindex="0" role="region" aria-label="Video examples">
+      <video class="clip" controls playsinline preload="none" poster="video-terraform.jpg" src="video-terraform.mp4" aria-label="Video: explaining the Terraform hack and why HashiCorp paused Terraform Cloud" style="display:block;border:0;object-fit:cover;background:#000"></video>
+      <video class="clip" controls playsinline preload="none" poster="video-ai-ransomware.jpg" src="video-ai-ransomware.mp4" aria-label="Video: an AI agent running a ransomware attack" style="display:block;border:0;object-fit:cover;background:#000"></video>
+      <video class="clip" controls playsinline preload="none" poster="video-fedramp.jpg" src="video-fedramp.mp4" aria-label="Video: what FedRAMP is and why it matters for a GRC career" style="display:block;border:0;object-fit:cover;background:#000"></video>
+    </div>
+    <div class="arrows"><button type="button" data-dir="-1" aria-label="Previous videos">&#8592;</button><button type="button" data-dir="1" aria-label="Next videos">&#8594;</button></div>
+  </div></div>
+</section>
+
+<section class="page" id="p-about">
+  <h1>A little more about me</h1>
+  <p>I am a New York native who likes figuring out how things work, and even more, explaining them to other people. That's what drew me to technology, and it's what keeps me busy in the security community today.</p>
+
+  <h2>How I got here</h2>
+  <p>I graduated from Baruch College in 2023 and joined American Express full-time that fall.</p>
+  <p>Throughout my time at the company, I've worn a few hats: I started as a software engineer, moved into product management, and now I'm in Technology Risk and Control, where I manage multiple audit engagements across SOX, SOC 1 and SOC 2.</p>
+  <p>Before Amex, I interned at iQ4, the New York City Department of Environmental Protection (DEP) and the Metropolitan Transportation Authority (MTA), in roles spanning cybersecurity and information systems.</p>
+
+  <h2>Leadership &amp; Community</h2>
+
+  <h3>GRC Engineering Club NYC</h3>
+  <div class="role">Founding President</div>
+  <div class="when">August 2026 - Present</div>
+  <p>Our New York City chapter is 150+ members strong, with events and learning sessions for anyone curious about GRC engineering. And we're just getting started, with lots more on the calendar for 2027!</p>
+  <p><a class="btn" style="font-size:13px;padding:3px 10px;margin-top:0" href="https://grcengclub.com/chapters/nyc">Check us out here!</a></p>
+  <div class="carousel">
+    <div class="track" tabindex="0" role="region" aria-label="GRC Engineering Club photos">
+      <img src="grc-speaking.jpg" width="1400" height="932" loading="lazy" alt="Speaking with a microphone at a GRC Engineering Club event">
+      <img src="grc-team.jpg" width="1400" height="935" loading="lazy" alt="A group of six posing together at a GRC Engineering Club event">
+      <img src="grc-audience.jpg" width="1400" height="935" loading="lazy" alt="A full room listening to a presentation at a GRC Engineering Club event">
+    </div>
+    <div class="arrows"><button type="button" data-dir="-1" aria-label="Previous club photos">&#8592;</button><button type="button" data-dir="1" aria-label="Next club photos">&#8594;</button></div>
+  </div>
+
+  <h3>ISACA New York Metropolitan Chapter</h3>
+   <div class="role">Chair of Academic Relations, Board Member</div>
+   <div class="when">June 2023 - Present</div>
+  <p>My favorite part of the role is organizing our annual Cybersecurity Case Study Competition. So far, it has brought together more than 600 students from the United States and several other countries and awarded $140K in scholarships.</p>
+  <p>None of it would be possible without the chapter's amazing network of volunteers, who show up for our students as mentors, academic advisors and judges.</p>
+  <p><a class="btn" style="font-size:13px;padding:3px 10px;margin-top:0" href="https://engage.isaca.org/newyorkmetropolitanchapter/committees/academic-relations">Learn more about us here!</a></p>
+  <div class="carousel">
+    <div class="track" tabindex="0" role="region" aria-label="ISACA photos">
+      <img src="isaca-awards.jpg" width="781" height="963" loading="lazy" alt="Presenting the Academic Relations Awards at a podium at an ISACA New York Metropolitan Chapter event">
+      <img src="isaca-panel.jpg" width="1183" height="881" loading="lazy" alt="Five women at the Women in Cybersecurity panel hosted by the ISACA Student Group at Baruch College">
+      <img src="isaca-networking.jpg" width="1400" height="1054" loading="lazy" alt="With three others at an ISACA networking event">
+    </div>
+    <div class="arrows"><button type="button" data-dir="-1" aria-label="Previous ISACA photos">&#8592;</button><button type="button" data-dir="1" aria-label="Next ISACA photos">&#8594;</button></div>
+  </div>
+
+  <h2>Professional Certifications</h2>
+  <ul class="certs">
+    <li><span class="tile" aria-hidden="true"><img src="logo-isaca.png" width="38" height="38" alt=""></span><span class="cert">Certified Information Security Manager (CISM)</span><span class="issuer">ISACA</span></li>
+    <li><span class="tile" aria-hidden="true"><img src="logo-comptia.svg" width="38" height="38" alt=""></span><span class="cert">Security+</span><span class="issuer">CompTIA</span></li>
+    <li><span class="tile" aria-hidden="true">CGE</span><span class="cert">CGE-Foundations</span><span class="issuer">GRC Engineering Club</span></li>
+  </ul>
+
+</section>
+
+<section class="page" id="p-projects">
+  <h2>Projects</h2>
+  <h3>Compliant S3 bucket with Terraform</h3>
+  <p style="margin:4px 0 0;font-size:15px;color:var(--soft)">CGE-Practitioner certification (In Progress)</p>
+  <ul class="tags"><li>Terraform</li><li>AWS S3</li><li>NIST SP 800-53</li></ul>
+  <a class="btn" href="https://github.com/iqma1/cgep-labs">GitHub Repo</a>
+
+  <h4>Overview</h4>
+  <p>I wrote an AWS S3 setup as code so that security controls are built in from the start, instead of being checked or fixed after the fact. It creates two buckets: one that holds data and a separate one that receives its access logs.</p>
+
+  <h4>Controls built in (NIST SP 800-53)</h4>
+  <div class="controls">
+    <div><b>SC-28</b><strong>Protection of information at rest</strong><p>Both buckets encrypt objects with AES-256 by default.</p></div>
+    <div><b>AC-3</b><strong>Access enforcement</strong><p>All four public access blocks are on for both buckets, so an ACL or bucket policy can't open them to the public.</p></div>
+    <div><b>CM-6</b><strong>Configuration settings</strong><p>Every taggable resource gets project, environment, managed-by and compliance scope tags by default. Project names must follow a naming rule, the environment must be dev, staging or prod, and the data bucket keeps old versions of files.</p></div>
+    <div><b>AU-3</b><strong>Content of audit records</strong><p>Requests to the data bucket are set to be logged in the separate log bucket.</p></div>
+  </div>
+
+  <h4>Evidence and testing</h4>
+  <p>I saved the Terraform plan and resulting state in the repo as evidence. I checked the data bucket's encryption, versioning and public access settings with the AWS CLI, then destroyed the resources. Log delivery is configured but not yet tested.</p>
+
+  <h4>What's next</h4>
+  <p>I want to add automated checks that review the Terraform plan every time the code changes. If encryption, a public access block, access logging or a required tag is missing, the check would fail and stop the change before anything is deployed. Each run would also leave a record I can keep as evidence, so compliance gets checked continuously instead of once.</p>
+</section>
+
+<div style="margin-top:64px;padding-top:32px;border-top:1px solid var(--line)">
+  <h2>Let's connect!</h2>
+  <p>Have a speaking invite, partnership or event in mind? I'd love to hear from you.</p>
+  <a class="btn" href="mailto:contact@iqramalik.com">Email me</a>
+</div>
+</main>
+<footer class="wrap">© 2026 Iqra Malik. Views are my own and do not represent my employer.</footer>
+<script>
+const pages=[...document.querySelectorAll('section.page')],links=[...document.querySelectorAll('nav a')];
+function show(){
+  const id=pages.some(p=>p.id==='p-'+location.hash.slice(1))?location.hash.slice(1):'home';
+  pages.forEach(p=>p.hidden=p.id!=='p-'+id);
+  const nav=id.startsWith('post-')?'content':id;
+  links.forEach(a=>a.hash==='#'+nav?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  scrollTo(0,0);
+}
+addEventListener('hashchange',show);show();
+document.querySelectorAll('.arrows button').forEach(b=>b.onclick=()=>{const t=b.closest('.carousel').querySelector('.track');t.scrollBy({left:b.dataset.dir*t.clientWidth*0.8})});
+</script>
+</body>
+</html>

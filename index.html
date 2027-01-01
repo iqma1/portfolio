@@ -93,6 +93,8 @@ section.page{padding:72px 0 8px}
 @media (min-width:761px){.stats{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:40px}.stats>div+div{border-left:2px solid var(--line);padding-left:40px}}
 #p-home .creator h2{margin-bottom:22px}
 #p-home .creator .stats{margin:36px 0}
+.track img.m-only{display:none}
+@media (max-width:760px){.track img.m-only{display:block}.hero img{display:none}}
 .post{max-width:720px}
 .post h2{font-size:24px;margin:36px 0 10px}
 .post li{margin:8px 0}
@@ -118,6 +120,7 @@ footer.wrap{margin-top:56px;padding:20px 0 36px;border-top:1px solid var(--line)
   </div><img src="iqra.png" width="451" height="451" alt="Iqra smiling in a purple graduation gown"></div>
   <div class="carousel">
     <div class="track" tabindex="0" role="region" aria-label="Photos">
+      <img class="m-only" src="iqra.png" width="451" height="451" alt="Iqra smiling in a purple graduation gown">
       <img src="club-talk.jpg" width="1200" height="676" loading="lazy" alt="Speaking into a microphone to a seated audience at a chapter event">
       <img src="cybertech.jpg" width="800" height="1170" loading="lazy" alt="Speaking on stage at Cybertech NYC 2024">
       <img src="isaca-gala.jpg" width="827" height="1200" loading="lazy" alt="In a black dress at an ISACA awards dinner">
